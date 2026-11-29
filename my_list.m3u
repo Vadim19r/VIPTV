@@ -1,42 +1,6 @@
 #EXTM3U url-tvg="https://iptvx.one/epg/epg_lite.xml.gz"
 #PLAYLIST:IPTVlite
-﻿﻿#EXTM3U
-#EXTINF:-1 group-title="Каналы от Dmitry-tv",D-TV6
-http://dmitry-tv.ddns.net:8666/his/CH_D-TV6
-#EXTINF:-1 group-title="Каналы от Dmitry-tv",Dmitry-tv HD
-http://dmitry-tv.ddns.net:8000/his/CH_DMITRY-TVHD
-
-
-#EXTINF:-1 group-title="ЭФИРНЫЕ",Первый канал (+4)
-#EXTVLCOPT:http-user-agent=IPTV
-http://dmi3y-tv.online/hls/DVB-T2/CH_1TV_4.m3u8
-#EXTINF:-1 group-title="ЭФИРНЫЕ",Россия 1 (+4)
-#EXTVLCOPT:http-user-agent=IPTV
-http://dmi3y-tv.online/hls/DVB-T2/CH_RUSSIA1_4.m3u8
-#EXTINF:-1 group-title="ЭФИРНЫЕ",НТВ (+4)
-#EXTVLCOPT:http-user-agent=IPTV
-http://dmi3y-tv.online/hls/DVB-T2/CH_NTV_4.m3u8
-#EXTINF:-1 group-title="ЭФИРНЫЕ",ТВЦ (+4)
-#EXTVLCOPT:http-user-agent=IPTV
-http://dmi3y-tv.online/hls/DVB-T2/CH_TVC_4.m3u8
-#EXTINF:-1 group-title="ЭФИРНЫЕ",РЕН ТВ (+4)
-#EXTVLCOPT:http-user-agent=IPTV
-http://dmi3y-tv.online/hls/DVB-T2/CH_RENTV_4.m3u8
-#EXTINF:-1 group-title="ЭФИРНЫЕ",СТС (+4)
-#EXTVLCOPT:http-user-agent=IPTV
-http://dmi3y-tv.online/hls/DVB-T2/CH_STS_4.m3u8
-#EXTINF:-1 group-title="ЭФИРНЫЕ",ТВ3 (+4)
-#EXTVLCOPT:http-user-agent=IPTV
-http://dmi3y-tv.online/hls/DVB-T2/CH_TV3_4.m3u8
-#EXTINF:-1 group-title="ЭФИРНЫЕ",Пятница! (+4)
-#EXTVLCOPT:http-user-agent=IPTV
-http://dmi3y-tv.online/hls/DVB-T2/CH_FRIDAY_4.m3u8
-#EXTINF:-1 group-title="ЭФИРНЫЕ",ТНТ (+4)
-#EXTVLCOPT:http-user-agent=IPTV
-http://dmi3y-tv.online/hls/DVB-T2/CH_TNT_4.m3u8
-#EXTINF:-1 group-title="ЭФИРНЫЕ",МУЗ ТВ (+4)
-#EXTVLCOPT:http-user-agent=IPTV
-http://dmi3y-tv.online/hls/DVB-T2/CH_MUZTV_4.m3u8
+﻿﻿
 #EXTINF:-1 tvg-id="match-tv" tvg-logo="https://iptvx.one/picons/match-tv.png" group-title="Спортивные"   ,Матч ТВ
 http://zabava-htlive.cdn.ngenix.net/hls/CH_MATCHTV/variant.m3u8
 #EXTINF:-1 tvg-logo="http://tv.ot.net.ru/tv-icon/62.png" tvg-name="match-boets", Матч! Боец
