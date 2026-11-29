@@ -17,6 +17,9 @@ http://zabava-htlive.cdn.ngenix.net/hls/CH_RENTV_4/variant.m3u8
 http://31.148.48.15/STS/index.m3u8
 #EXTINF:-1 group-title="ЭФИРНЫЕ",СТС (+4)
 http://dmi3y-tv.online/hls/DVB-T2/CH_STS_4.m3u8
+#EXTINF:-1 group-title="ЭФИРНЫЕ",СТС (+4)
+#EXTVLCOPT:http-user-agent=IPTV
+http://dmi3y-tv.online/hls/DVB-T2/CH_STS_4.m3u8
 #EXTINF:-1 tvg-id="piatnica-pl4" tvg-logo="https://iptvx.one/picons/piatnica.png" group-title="Общественные" ,Пятница!
 https://zabava-htlive.cdn.ngenix.net/hls/CH_PYATNIZZA_4/variant.m3u8
 #EXTINF:-1 tvg-id="match-tv" tvg-logo="https://iptvx.one/picons/match-tv.png" group-title="Спортивные"   ,Матч ТВ
