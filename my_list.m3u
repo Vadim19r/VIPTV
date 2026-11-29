@@ -1,8 +1,66 @@
 #EXTM3U url-tvg="https://iptvx.one/epg/epg_lite.xml.gz"
 #PLAYLIST:IPTVlite
 ﻿﻿
-#EXTINF:-1 tvg-id="match-tv" tvg-logo="https://iptvx.one/picons/match-tv.png" group-title="Спортивные"   ,Матч ТВ
-http://zabava-htlive.cdn.ngenix.net/hls/CH_MATCHTV/variant.m3u8
+#EXTINF:-1 group-title="АБАКАН",Первый канал (Абакан)
+http://dmi3y-tv.online/hls/zabava/region/ABAKAN/CH_1TV.m3u8
+
+#EXTINF:-1 group-title="АБАКАН",Россия 1 (Абакан)
+http://dmi3y-tv.online/hls/zabava/region/ABAKAN/CH_ROSSIA1.
+
+#EXTINF:-1 group-title="АБАКАН",Матч! (Абакан)
+http://dmi3y-tv.online/hls/zabava/region/ABAKAN/CH_MATCHTV.m3u8
+
+#EXTINF:-1 group-title="АБАКАН",НТВ (Абакан)
+http://dmi3y-tv.online/hls/zabava/region/ABAKAN/CH_NTV.m3u8
+
+#EXTINF:-1 group-title="АБАКАН",Пятый канал (Абакан)
+http://dmi3y-tv.online/hls/zabava/region/ABAKAN/CH_5TV.m3u8
+
+#EXTINF:-1 group-title="АБАКАН",Россия 24 (Абакан)
+http://dmi3y-tv.online/hls/zabava/region/ABAKAN/CH_ROSSIA24.m3u8
+
+#EXTINF:-1 group-title="АБАКАН",Карусель (Абакан)
+http://dmi3y-tv.online/hls/zabava/region/ABAKAN/CH_KARUSEL.m3u8
+
+#EXTINF:-1 group-title="АБАКАН",ТВЦ (Абакан)
+http://dmi3y-tv.online/hls/zabava/region/ABAKAN/CH_TVC.m3u8
+
+#EXTINF:-1 group-title="АБАКАН",РЕН ТВ (Абакан)
+http://dmi3y-tv.online/hls/zabava/region/ABAKAN/CH_RENTV.m3u8
+
+#EXTINF:-1 group-title="АБАКАН",СТС (Абакан)
+http://dmi3y-tv.online/hls/zabava/region/ABAKAN/CH_STS.m3u8
+
+#EXTINF:-1 group-title="АБАКАН",Домашний (Абакан)
+http://dmi3y-tv.online/hls/zabava/region/ABAKAN/CH_DOMASHNIY.m3u8
+
+#EXTINF:-1 group-title="АБАКАН",ТВ3 (Абакан)
+http://dmi3y-tv.online/hls/zabava/region/ABAKAN/CH_TV3.m3u8
+
+#EXTINF:-1 group-title="АБАКАН",Пятница! (Абакан)
+http://dmi3y-tv.online/hls/zabava/region/ABAKAN/CH_FRIDAY.
+
+#EXTINF:-1 group-title="АБАКАН",Звезда (Абакан)
+http://dmi3y-tv.online/hls/zabava/region/ABAKAN/CH_ZVEZDA.m3u8
+
+#EXTINF:-1 group-title="АБАКАН",МИР (Абакан)
+http://dmi3y-tv.online/hls/zabava/region/ABAKAN/CH_MIR.m3u8
+
+#EXTINF:-1 group-title="АБАКАН",ТНТ (Абакан)
+http://dmi3y-tv.online/hls/zabava/region/ABAKAN/CH_TNT.m3u8
+
+#EXTINF:-1 group-title="АБАКАН",МУЗ ТВ (Абакан)
+http://dmi3y-tv.online/hls/zabava/region/ABAKAN/CH_MUZTV.m3u8
+
+#EXTINF:-1 group-title="АБАКАН",РТС (Абакан)
+http://dmi3y-tv.online/hls/zabava/region/ABAKAN/CH_RTSHD720.m3u8
+
+#EXTINF:-1 group-title="АБАКАН",ТВ-7 (Абакан)
+http://dmi3y-tv.online/hls/zabava/region/ABAKAN/CH_TV7.m3u8
+
+#EXTINF:-1 group-title="АБАКАН",Абакан 24 HD (Абакан)
+http://dmi3y-tv.online/hls/zabava/region/ABAKAN/CH_ABAKAN24HD.m3u8
+
 #EXTINF:-1 tvg-logo="http://tv.ot.net.ru/tv-icon/62.png" tvg-name="match-boets", Матч! Боец
 http://tv.ot.net.ru/channel/62/index.m3u8
 
